@@ -2,4 +2,4 @@ LR supports publishing services as a way to export photos to either cloud servic
 
 However, figuring out which photos need uploading was always a bit painful as there is no way to list which files have changed. Also, publishing services require non-trivial setup and are designed as long-term concepts. 
 
-In Kouki2, export folders are temporary disk folders which are created when needed with one click and can be deleted quickly once not needed. With 
+In Kouki2, export folders are temporary disk folders which are created when needed with one click and can be deleted quickly once not needed. Export folders supports [history](https://github.com/alexezh/kouki2/wiki/Collections-with-history) which reduces the need to give folder a name. If you need to expose few photos to disk for some reason, select them and export. Kouki2 will keep track of export locations and suggest to clean them up.
