@@ -1,3 +1,12 @@
+The application consists of 3 parts: 
+- kouki2 app itself, 
+- LLAVA for image to text
+- koukiml for text embedding processing
+
+At this point last two steps require manual installation. 
+
+To install Kouki2 on M1/M2 OSX, download prebuild package and install it. For other platforms you will have to build from source
+
 Full text indexing:
 
 1. Download [llava-v1.5-7b-q4.llamafile](https://huggingface.co/jartine/llava-v1.5-7B-GGUF/resolve/main/llava-v1.5-7b-q4.llamafile?download=true) (3.97 GB).
@@ -22,17 +31,12 @@ chmod +x llava-v1.5-7b-q4.llamafile
 
 To install text embedding
 
+1. Download [koukiml](https://github.com/alexezh/koukiml.
 
-Kouki2 is implemented as DotNet local service providing storage and access to file system with UI built in React. By default the service only accepts connections from localhost; but can be extended to bind to public IPs. There is no authentication or HTTPS; so if you decide to expose it on the network, it is better to put it under Ngix or similar frontend service. Kouki2 stores metadata in two sqlite databases: photo and thumbnails.
+2. Unzip
 
-Installation:
-- install DotNet Core
-- cd kouki2/cs
-- dotnet build koukisrv.csproj
-- dotnet run
+3. Run koukiml
 
-UI is built from web directory. 
-- install nodejs
-- go to web directory and run "npm install"
-- run "npm run build" to produce build
-- copy to web/build to cs/wwwroot directory 
+```sh
+./koukiml
+```
