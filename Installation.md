@@ -5,7 +5,7 @@ The application consists of 3 parts:
 
 At this point last two steps require manual installation. 
 
-To install Kouki2 on M1/M2 OSX, download prebuild package and install it. For other platforms you will have to build from source, see [Building]
+To install Kouki2 on M1/M2 OSX, download prebuild package and install it. For other platforms you will have to build from source, see [[Building from source](https://github.com/alexezh/kouki2/wiki/Building-from-source)]
 
 Full text indexing:
 
